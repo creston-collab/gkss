@@ -1,0 +1,76 @@
+{
+  "phaseStack": "<div class=\"phase-stack\"><div class=\"phase-item\"><h6>Phase 1: Evaluate &amp; Extract</h6><p>Run baseline analysis with Digital Readiness Matrix and define the real problem.</p></div><div class=\"phase-item\"><h6>Phase 2: Design &amp; Deploy</h6><p>Select intervention path and map to Geekulcha mandate.</p></div><div class=\"phase-item\"><h6>Phase 3: Grow &amp; Generate</h6><p>Deliver intervention while upskilling facilitators and collecting execution proof.</p></div><div class=\"phase-item\"><h6>Phase 4: Embed &amp; Expand</h6><p>Convert impact data into sustainable hub operations, partnerships, and expansion.</p></div></div>",
+  "edgeStack": "<div class=\"phase-stack\"><div class=\"phase-item\"><h6>1. Empathize (Discovery)</h6><p>Uncover verified digital and socio-economic bottlenecks via localized stakeholder interviews.</p></div><div class=\"phase-item\"><h6>2. Design (Architecture)</h6><p>Build a lean, highly targeted STEAM intervention roadmap based on the verified need.</p></div><div class=\"phase-item\"><h6>3. Grow (Execution / Intrakulcha)</h6><p>Deliver intervention while developing facilitators through practical leadership and delivery exposure.</p></div><div class=\"phase-item\"><h6>4. Evaluate (Metrics)</h6><p>Track actionable outcomes, generate impact report, and decide scale / iterate actions.</p></div></div>",
+  "boards": {
+    "ncdev-ecosystem-canvas": {
+      "title": "NCDev Ecosystem Canvas",
+      "desc": "Interactive layout with Reality, Engine, and Output zones across eight connected blocks.",
+      "meta": "Integrated Tool: Evaluate + Design/Grow + Embed"
+    },
+    "local-impact": {
+      "title": "Local Impact Canvas Board",
+      "desc": "Use this to design a needs-based STEAM initiative from discovery to measurable impact.",
+      "meta": "Framework Asset: Local Impact Canvas"
+    },
+    "outreach-playbook": {
+      "title": "GKSS Outreach Playbook Board",
+      "desc": "Plan your chapter delivery assets for each phase of the session framework.",
+      "meta": "Guide Asset: GKSS Outreach Playbook"
+    },
+    "measurement-kit": {
+      "title": "Impact Measurement Kit Board",
+      "desc": "Track baseline, target, and evidence so chapter impact is measurable and repeatable.",
+      "meta": "Tool Asset: Impact Measurement Kit"
+    },
+    "ecosystem-map": {
+      "title": "Geekulcha Ecosystem Strategy Board",
+      "desc": "Map mentors, partners, institutions, and conversion paths into sustainable operations.",
+      "meta": "Network Asset: Geekulcha Ecosystem Connector"
+    },
+    "edge-methodology": {
+      "title": "E.D.G.E. Methodology Board",
+      "desc": "Interactive board for Empathize, Design, Grow, Evaluate as your operational standard.",
+      "meta": "Framework Asset: E.D.G.E. Methodology"
+    },
+    "framework-compare": {
+      "title": "Current vs E.D.G.E. Comparison Board",
+      "desc": "Compare your current NCDev phase stack and the E.D.G.E model to choose best session delivery.",
+      "meta": "Decision Tool: Session Fit Comparison"
+    },
+    "digital-readiness-matrix": {
+      "title": "NCDev Digital Readiness Matrix™",
+      "desc": "Evaluate your community across 5 digital capability dimensions and map immediate intervention gaps.",
+      "meta": "Assessment Tool: Phase 1 Evaluate & Extract"
+    },
+    "commitment-idea": {
+      "title": "Commitment Builder: STEAM Programme Idea",
+      "desc": "Turn your first commitment into a concrete programme concept.",
+      "meta": "What You Leave With #1"
+    },
+    "commitment-improvement": {
+      "title": "Commitment Builder: Outreach Improvement",
+      "desc": "Define one high-impact improvement to your chapter outreach model.",
+      "meta": "What You Leave With #2"
+    },
+    "commitment-metric": {
+      "title": "Commitment Builder: Measurable Outcome",
+      "desc": "Define one clear metric, data source, and review rhythm.",
+      "meta": "What You Leave With #3"
+    },
+    "intervention-blueprint": {
+      "title": "NCDev Intervention Blueprint™ (Phase 2)",
+      "desc": "Map Readiness Scores to NCDev Tech Stacks and Proprietary Curriculums.",
+      "meta": "Phase 2: Design & Deploy"
+    },
+    "facilitator-upskilling": {
+      "title": "Facilitator Upskilling Model™ (Phase 3)",
+      "desc": "The Tri-Level Growth Matrix turning chapter leaders into tech professionals.",
+      "meta": "Phase 3: Grow & Generate"
+    },
+    "lcno-commercialization": {
+      "title": "LCNO Commercialization Blueprint™ (Phase 4)",
+      "desc": "Transitioning from temporary intervention to self-sustaining tech node.",
+      "meta": "Phase 4: Embed & Expand"
+    }
+  }
+}
